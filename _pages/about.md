@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm Bing-Yue Wu, and you can call me Bing. I am currently a Ph.D. candidate in the School of Electrical, Computer and Energy Engineering (ECEE) at <a href="https://ecee.engineering.asu.edu/" style="text-decoration: none;">Arizona State University</a>. My research interests include **generative AI-based electronic design automation (EDA) enablement and solutions**, **agentic electronic design automation (ADA)**, and **open-source EDA tools**.
+Hi! I'm Bing-Yue Wu, and you can call me Bing. I am currently a Ph.D. candidate in the School of Electrical, Computer and Energy Engineering (ECEE) at <a href="https://ecee.engineering.asu.edu/" style="text-decoration: none;">Arizona State University</a>, advised by <a href="https://faculty.engineering.asu.edu/vidyachhabria/" style="text-decoration: none;">Prof. Vidya Chhabria</a>. My research interests include **generative AI-based electronic design automation (EDA) enablement and solutions**, **agentic electronic design automation (ADA)**, and **open-source EDA tools**.
 
 I received M.S. and B.S. in electrical engineering, both from <a href="https://www.ntust.edu.tw/?Lang=en" style="text-decoration: none;">National Taiwan University of Science and Technology</a> (Taiwan Tech, NTUST), Taiwan. Previously, I was advised by Prof. <a href="https://syfang703.github.io/ntust-edalab/" style="text-decoration: none;">Shao-Yun Fang</a>.
 
@@ -118,7 +118,7 @@ For detailed descriptions: <a href="https://bingyuew.github.io/files/CV.pdf" sty
     <img src="/images/asu_logo.png" alt="ASU logo" width="148" height="60">
   </div>
   <div>
-    Doctoral Studies in Electrical Engineering, <i>2023-2026</i><br>
+    Doctoral Studies in Electrical Engineering, <i>2023-2027</i><br>
     Ph.D. candidacy achieved, 2026<br>
     Arizona State University, USA
   </div>
